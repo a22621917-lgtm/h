@@ -1,0 +1,6 @@
+{
+  "name": "MIST (StreamLens) README & 利用規約",
+  "description": "na8526130-cell/r- 向けの拡張READMEおよび利用規約（利用条約）プレビュー・編集・エクスポートツール",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
